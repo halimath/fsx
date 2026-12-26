@@ -1,5 +1,7 @@
 # fsx
 
+**THIS REPO HAS BEEN ARCHIVED. DEVELOPMENT CONTINUES ON https://codeberg.org/halimath/fsx**
+
 Extended filesystem abstractions for golang!
 
 # About
